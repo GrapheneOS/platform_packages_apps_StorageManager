@@ -19,19 +19,20 @@ package com.android.storagemanager.deletionhelper;
 import android.content.Context;
 import android.os.Parcel;
 import android.os.Parcelable;
+import android.util.AttributeSet;
+import android.view.AbsSavedState;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.Checkable;
+import android.widget.ImageView;
+import android.widget.ProgressBar;
+import android.widget.TextView;
+
 import androidx.core.view.accessibility.AccessibilityNodeInfoCompat;
 import androidx.preference.Preference;
 import androidx.preference.PreferenceGroup;
 import androidx.preference.PreferenceViewHolder;
-import android.util.AttributeSet;
 
-import android.view.View;
-import android.view.ViewGroup;
-import android.widget.Checkable;
-
-import android.widget.ImageView;
-import android.widget.ProgressBar;
-import android.widget.TextView;
 import com.android.internal.annotations.VisibleForTesting;
 import com.android.storagemanager.R;
 import com.android.storagemanager.deletionhelper.DeletionType.LoadingStatus;
@@ -156,7 +157,8 @@ public class CollapsibleCheckboxPreferenceGroup extends PreferenceGroup implemen
     protected Parcelable onSaveInstanceState() {
         final Parcelable superState = super.onSaveInstanceState();
 
-        final SavedState myState = new SavedState(superState);
+        final SavedState myState = new SavedState(AbsSavedState.EMPTY_STATE);
+        myState.realSuperState = superState;
         myState.checked = isChecked();
         myState.collapsed = isCollapsed();
         return myState;
@@ -171,7 +173,9 @@ public class CollapsibleCheckboxPreferenceGroup extends PreferenceGroup implemen
         }
 
         SavedState myState = (SavedState) state;
-        super.onRestoreInstanceState(myState.getSuperState());
+        Parcelable superState =
+                myState.realSuperState != null ? myState.realSuperState : AbsSavedState.EMPTY_STATE;
+        super.onRestoreInstanceState(superState);
         setChecked(myState.checked);
         setCollapse(myState.collapsed);
     }
@@ -196,11 +200,13 @@ public class CollapsibleCheckboxPreferenceGroup extends PreferenceGroup implemen
     private static class SavedState extends BaseSavedState {
         boolean checked;
         boolean collapsed;
+        Parcelable realSuperState;
 
         public SavedState(Parcel source) {
             super(source);
             checked = source.readInt() != 0;
             collapsed = source.readInt() != 0;
+            realSuperState = source.readParcelable(getClass().getClassLoader());
         }
 
         public SavedState(Parcelable superState) {
@@ -212,6 +218,7 @@ public class CollapsibleCheckboxPreferenceGroup extends PreferenceGroup implemen
             super.writeToParcel(dest, flags);
             dest.writeInt(checked ? 1 : 0);
             dest.writeInt(collapsed ? 1 : 0);
+            dest.writeParcelable(realSuperState, flags);
         }
 
         public static final Parcelable.Creator<SavedState> CREATOR =
