@@ -30,7 +30,10 @@ android_app {
         "StorageManager-lib",
     ],
 
-    libs: ["keepanno-annotations"],
+    libs: [
+        "keepanno-annotations",
+        "org.apache.http.legacy.stubs",
+    ],
 
     uses_libs: ["org.apache.http.legacy"],
 
