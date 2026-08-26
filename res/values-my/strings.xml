@@ -39,7 +39,6 @@
     <string name="deletion_helper_clear_dialog_message" msgid="5196490478187120700">"အကြောင်းအရာ၏ <xliff:g id="CLEARABLE_BYTES">%1$s</xliff:g> ကို သင့်စက်ပစ္စည်းထဲမှနေ၍ ဖယ်ရှားလိုက်ပါမည်"</string>
     <string name="deletion_helper_clear_dialog_remove" msgid="863575755467985516">"နေရာလွတ် ပြုလုပ်ရန်"</string>
     <string name="deletion_helper_upsell_title" msgid="8512037674466762017">"သိုလှောင်ခန်းကို အလိုအလျောက်စီမံခန့်ခွဲမလား။"</string>
-    <string name="deletion_helper_upsell_summary" msgid="2301597713694474407">"ယခု <xliff:g id="USED">%1$s</xliff:g> နေရာလွတ်သွားပါပြီ။ သင့်စက်ပစ္စည်းထဲရှိ မိတ္တူကူးထားသည့်အရာများအား ဖယ်ရှားခြင်းဖြင့် နေရာလွတ်များ အလိုအလျောက်ပြုလုပ်ရန် သိုလှောင်ခန်းစီမံခန့်ခွဲမှုစနစ်ကို အသုံးပြုပါ။"</string>
     <string name="deletion_helper_upsell_cancel" msgid="7084167642850053889">"မလိုပါ"</string>
     <string name="deletion_helper_upsell_activate" msgid="7157360257760895976">"ဖွင့်ရန်"</string>
     <string name="deletion_helper_apps_group_title" msgid="2578309121350341258">"အသုံးနည်းသော အက်ပ်များ"</string>

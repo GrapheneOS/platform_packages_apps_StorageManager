@@ -39,7 +39,6 @@
     <string name="deletion_helper_clear_dialog_message" msgid="5196490478187120700">"আপোনাৰ ডিভাইচৰ পৰা <xliff:g id="CLEARABLE_BYTES">%1$s</xliff:g> সমল আঁতৰোৱা হ\'ব"</string>
     <string name="deletion_helper_clear_dialog_remove" msgid="863575755467985516">"সঞ্চয়াগাৰত ঠাই খালী কৰক"</string>
     <string name="deletion_helper_upsell_title" msgid="8512037674466762017">"ষ্ট’ৰেজ স্বয়ংক্ৰিয়ভাৱে পৰিচালনা কৰিবনে?"</string>
-    <string name="deletion_helper_upsell_summary" msgid="2301597713694474407">"এতিয়া ষ্ট’ৰেজত <xliff:g id="USED">%1$s</xliff:g> ঠাই খালী হৈছে৷ আপোনাৰ ডিভাইচৰ পৰা বেক আপ লোৱা সমল আঁতৰাই ষ্ট’ৰেজ মেনেজাৰক স্বয়ংক্ৰিয়ভাৱে খালী ঠাই উলিয়াবলৈ দিবনে?"</string>
     <string name="deletion_helper_upsell_cancel" msgid="7084167642850053889">"নালাগে, ধন্যবাদ"</string>
     <string name="deletion_helper_upsell_activate" msgid="7157360257760895976">"অন কৰক"</string>
     <string name="deletion_helper_apps_group_title" msgid="2578309121350341258">"সঘনাই ব্যৱহাৰ নোহোৱা এপ্‌সমূহ"</string>

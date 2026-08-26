@@ -39,7 +39,6 @@
     <string name="deletion_helper_clear_dialog_message" msgid="5196490478187120700">"तुमच्या डिव्हाइसवरील <xliff:g id="CLEARABLE_BYTES">%1$s</xliff:g> आशय काढून टाकला जाईल"</string>
     <string name="deletion_helper_clear_dialog_remove" msgid="863575755467985516">"जागा मोकळी करा"</string>
     <string name="deletion_helper_upsell_title" msgid="8512037674466762017">"स्टोरेज स्वयंचलितपणे व्यवस्थापित करायचे?"</string>
-    <string name="deletion_helper_upsell_summary" msgid="2301597713694474407">"आता <xliff:g id="USED">%1$s</xliff:g> मोकळे आहे. स्टोरेज व्यवस्‍थापकास तुमच्या डिव्हाइस वरून बॅक अप घेतलेली आशय काढून आपोआप स्थान मोकळे करू द्यायचे?"</string>
     <string name="deletion_helper_upsell_cancel" msgid="7084167642850053889">"नाही, नको"</string>
     <string name="deletion_helper_upsell_activate" msgid="7157360257760895976">"सुरू करा"</string>
     <string name="deletion_helper_apps_group_title" msgid="2578309121350341258">"वारंवार न वापरले जाणारे अ‍ॅप्स"</string>

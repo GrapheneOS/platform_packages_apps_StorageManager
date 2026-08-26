@@ -39,7 +39,6 @@
     <string name="deletion_helper_clear_dialog_message" msgid="5196490478187120700">"<xliff:g id="CLEARABLE_BYTES">%1$s</xliff:g> ਸਮੱਗਰੀ ਨੂੰ ਤੁਹਾਡੇ ਡੀਵਾਈਸ ਤੋਂ ਹਟਾਇਆ ਜਾਵੇਗਾ"</string>
     <string name="deletion_helper_clear_dialog_remove" msgid="863575755467985516">"ਜਗ੍ਹਾ ਖਾਲੀ ਕਰੋ"</string>
     <string name="deletion_helper_upsell_title" msgid="8512037674466762017">"ਕੀ ਸਵੈਚਲਿਤ ਤਰੀਕੇ ਨਾਲ ਸਟੋਰੇਜ ਦਾ ਪ੍ਰਬੰਧਨ ਕਰਨਾ ਹੈ?"</string>
-    <string name="deletion_helper_upsell_summary" msgid="2301597713694474407">"<xliff:g id="USED">%1$s</xliff:g> ਹੁਣ ਖਾਲੀ ਹੈ। ਕੀ ਸਟੋਰੇਜ ਪ੍ਰਬੰਧਕ ਨੂੰ ਤੁਹਾਡੇ ਡੀਵਾਈਸ ਤੋਂ ਬੈਕਅੱਪ ਲਈ ਗਈ ਸਮੱਗਰੀ ਨੂੰ ਹਟਾਉਣ ਦੁਆਰਾ ਸਵੈਚਲਿਤ ਤਰੀਕੇ ਨਾਲ ਜਗ੍ਹਾ ਖਾਲੀ ਕਰਨ ਦੇਣੀ ਹੈ?"</string>
     <string name="deletion_helper_upsell_cancel" msgid="7084167642850053889">"ਨਹੀਂ ਧੰਨਵਾਦ"</string>
     <string name="deletion_helper_upsell_activate" msgid="7157360257760895976">"ਚਾਲੂ ਕਰੋ"</string>
     <string name="deletion_helper_apps_group_title" msgid="2578309121350341258">"ਕਦੇ-ਕਦੇ ਵਰਤੀਆਂ ਜਾਂਦੀਆਂ ਐਪਾਂ"</string>

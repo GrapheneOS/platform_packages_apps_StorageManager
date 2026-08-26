@@ -39,7 +39,6 @@
     <string name="deletion_helper_clear_dialog_message" msgid="5196490478187120700">"<xliff:g id="CLEARABLE_BYTES">%1$s</xliff:g> indhold fjernes fra din enhed"</string>
     <string name="deletion_helper_clear_dialog_remove" msgid="863575755467985516">"Frigør plads"</string>
     <string name="deletion_helper_upsell_title" msgid="8512037674466762017">"Vil du administrere lagerplads automatisk?"</string>
-    <string name="deletion_helper_upsell_summary" msgid="2301597713694474407">"Der er nu frigivet <xliff:g id="USED">%1$s</xliff:g>. Vil du automatisk lade Lageradministrator frigøre plads ved at fjerne sikkerhedskopieret indhold fra dine enheder?"</string>
     <string name="deletion_helper_upsell_cancel" msgid="7084167642850053889">"Nej tak"</string>
     <string name="deletion_helper_upsell_activate" msgid="7157360257760895976">"Aktivér"</string>
     <string name="deletion_helper_apps_group_title" msgid="2578309121350341258">"Sjældent brugte apps"</string>

@@ -39,7 +39,6 @@
     <string name="deletion_helper_clear_dialog_message" msgid="5196490478187120700">"Sadržaj veličine <xliff:g id="CLEARABLE_BYTES">%1$s</xliff:g> će biti uklonjen s vašeg uređaja"</string>
     <string name="deletion_helper_clear_dialog_remove" msgid="863575755467985516">"Oslobodi prostor"</string>
     <string name="deletion_helper_upsell_title" msgid="8512037674466762017">"Želite li automatsko upravljanje pohrane?"</string>
-    <string name="deletion_helper_upsell_summary" msgid="2301597713694474407">"Sada je slobodno <xliff:g id="USED">%1$s</xliff:g>. Želite li da Upravitelj pohrane automatski oslobodi prostor tako što će iz vašeg uređaja ukloniti sigurnosnu kopiju sadržaja?"</string>
     <string name="deletion_helper_upsell_cancel" msgid="7084167642850053889">"Ne, hvala"</string>
     <string name="deletion_helper_upsell_activate" msgid="7157360257760895976">"Uključi"</string>
     <string name="deletion_helper_apps_group_title" msgid="2578309121350341258">"Aplikacije koje se ne koriste često"</string>

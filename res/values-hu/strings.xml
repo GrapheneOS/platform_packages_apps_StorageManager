@@ -39,7 +39,6 @@
     <string name="deletion_helper_clear_dialog_message" msgid="5196490478187120700">"<xliff:g id="CLEARABLE_BYTES">%1$s</xliff:g> tartalom lesz eltávolítva eszközéről"</string>
     <string name="deletion_helper_clear_dialog_remove" msgid="863575755467985516">"Tárhely felszabadítása"</string>
     <string name="deletion_helper_upsell_title" msgid="8512037674466762017">"Automatikusan kívánja kezelni a tárhelyet?"</string>
-    <string name="deletion_helper_upsell_summary" msgid="2301597713694474407">"<xliff:g id="USED">%1$s</xliff:g> szabad. Szeretné, hogy a tárhelykezelő automatikusan tárhelyet szabadítson fel eszközén az olyan tartalmak eltávolításával, amelyekről már készült biztonsági másolat?"</string>
     <string name="deletion_helper_upsell_cancel" msgid="7084167642850053889">"Köszönöm, nem"</string>
     <string name="deletion_helper_upsell_activate" msgid="7157360257760895976">"Bekapcsolás"</string>
     <string name="deletion_helper_apps_group_title" msgid="2578309121350341258">"Ritkán használt alkalmazások"</string>

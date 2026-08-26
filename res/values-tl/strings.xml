@@ -39,7 +39,6 @@
     <string name="deletion_helper_clear_dialog_message" msgid="5196490478187120700">"<xliff:g id="CLEARABLE_BYTES">%1$s</xliff:g> ng content ang aalisin sa iyong device"</string>
     <string name="deletion_helper_clear_dialog_remove" msgid="863575755467985516">"Magbakante ng espasyo"</string>
     <string name="deletion_helper_upsell_title" msgid="8512037674466762017">"Gusto mo bang awtomatikong pamahalaan ang storage?"</string>
-    <string name="deletion_helper_upsell_summary" msgid="2301597713694474407">"<xliff:g id="USED">%1$s</xliff:g> na ang bakante. Gusto mo bang hayaan ang Storage manager na awtomatikong magbakante ng espasyo sa pamamagitan ng pag-aalis ng naka-back up na content sa iyong device?"</string>
     <string name="deletion_helper_upsell_cancel" msgid="7084167642850053889">"Salamat na lang"</string>
     <string name="deletion_helper_upsell_activate" msgid="7157360257760895976">"I-on"</string>
     <string name="deletion_helper_apps_group_title" msgid="2578309121350341258">"Mga app na hindi madalas gamitin"</string>

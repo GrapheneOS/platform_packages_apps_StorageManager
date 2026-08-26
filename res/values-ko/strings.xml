@@ -39,7 +39,6 @@
     <string name="deletion_helper_clear_dialog_message" msgid="5196490478187120700">"기기에서 <xliff:g id="CLEARABLE_BYTES">%1$s</xliff:g>의 콘텐츠가 삭제됩니다."</string>
     <string name="deletion_helper_clear_dialog_remove" msgid="863575755467985516">"여유 공간 확보"</string>
     <string name="deletion_helper_upsell_title" msgid="8512037674466762017">"저장용량을 자동으로 관리하시겠습니까?"</string>
-    <string name="deletion_helper_upsell_summary" msgid="2301597713694474407">"이제 <xliff:g id="USED">%1$s</xliff:g>의 여유 공간이 확보되었습니다. 저장용량 관리자가 백업된 콘텐츠를 기기에서 삭제하여 공간을 자동으로 확보하도록 하시겠습니까?"</string>
     <string name="deletion_helper_upsell_cancel" msgid="7084167642850053889">"아니요"</string>
     <string name="deletion_helper_upsell_activate" msgid="7157360257760895976">"사용"</string>
     <string name="deletion_helper_apps_group_title" msgid="2578309121350341258">"자주 사용되지 않는 앱"</string>

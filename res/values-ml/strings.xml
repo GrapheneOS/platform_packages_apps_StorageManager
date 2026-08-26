@@ -39,7 +39,6 @@
     <string name="deletion_helper_clear_dialog_message" msgid="5196490478187120700">"ഉപകരണത്തിൽ നിന്ന് <xliff:g id="CLEARABLE_BYTES">%1$s</xliff:g> ഉള്ളടക്കം നീക്കം ചെയ്യപ്പെടും"</string>
     <string name="deletion_helper_clear_dialog_remove" msgid="863575755467985516">"ഇടം സൃഷ്ടിക്കുക"</string>
     <string name="deletion_helper_upsell_title" msgid="8512037674466762017">"സ്വയമേവ സ്റ്റോറേജ് മാനേജുചെയ്യണോ?"</string>
-    <string name="deletion_helper_upsell_summary" msgid="2301597713694474407">"<xliff:g id="USED">%1$s</xliff:g> ഇടം ഇപ്പോഴുണ്ട്. ബാക്കപ്പെടുത്ത ഉള്ളടക്കം സ്വയമേവ നിങ്ങളുടെ ഉപകരണത്തിൽ നിന്ന് നീക്കംചെയ്തുകൊണ്ട് ഇടം സൃഷ്ടിക്കാൻ സ്റ്റോറേജ് മാനേജറെ അനുവദിക്കണോ?"</string>
     <string name="deletion_helper_upsell_cancel" msgid="7084167642850053889">"വേണ്ട, നന്ദി"</string>
     <string name="deletion_helper_upsell_activate" msgid="7157360257760895976">"ഓണാക്കുക"</string>
     <string name="deletion_helper_apps_group_title" msgid="2578309121350341258">"അപൂർവ്വമായി ഉപയോഗിക്കുന്ന ആപ്‌സ്"</string>
