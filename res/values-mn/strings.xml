@@ -39,7 +39,6 @@
     <string name="deletion_helper_clear_dialog_message" msgid="5196490478187120700">"<xliff:g id="CLEARABLE_BYTES">%1$s</xliff:g> агуулгыг таны төхөөрөмжөөс устгана"</string>
     <string name="deletion_helper_clear_dialog_remove" msgid="863575755467985516">"Сул зай гаргах"</string>
     <string name="deletion_helper_upsell_title" msgid="8512037674466762017">"Санг автоматаар удирдах уу?"</string>
-    <string name="deletion_helper_upsell_summary" msgid="2301597713694474407">"<xliff:g id="USED">%1$s</xliff:g> сул байна. Таны төхөөрөмжөөс нөөцөлсөн агуулгыг устгаж, багтаамжийг автоматаар нэмэгдүүлэх зөвшөөрлийг Сангийн менежерт олгох уу?"</string>
     <string name="deletion_helper_upsell_cancel" msgid="7084167642850053889">"Үгүй, баярлалаа"</string>
     <string name="deletion_helper_upsell_activate" msgid="7157360257760895976">"Асаах"</string>
     <string name="deletion_helper_apps_group_title" msgid="2578309121350341258">"Ховор ашигласан апп"</string>

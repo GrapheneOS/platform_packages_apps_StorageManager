@@ -39,7 +39,6 @@
     <string name="deletion_helper_clear_dialog_message" msgid="5196490478187120700">"අන්තර්ගතයෙන් <xliff:g id="CLEARABLE_BYTES">%1$s</xliff:g> ඔබේ උපාංගයෙන් ඉවත් කරනු ඇත"</string>
     <string name="deletion_helper_clear_dialog_remove" msgid="863575755467985516">"ඉඩ නිදහස් කර ගන්න"</string>
     <string name="deletion_helper_upsell_title" msgid="8512037674466762017">"ගබඩාව ස්වයංක්‍රියව කළමනාකරණය කරන්නද?"</string>
-    <string name="deletion_helper_upsell_summary" msgid="2301597713694474407">"<xliff:g id="USED">%1$s</xliff:g> දැන් නිදහස්ය. ඔබේ උපාංගය වෙතින් උපස්ථ කළ අන්තර්ගතය ඉවත් කිරීමෙන් ස්වයංක්‍රියව ඉඩ නිදහස් කර ගැනීමට ගබඩා කළමනාකරුට ඉඩ දෙන්නද?"</string>
     <string name="deletion_helper_upsell_cancel" msgid="7084167642850053889">"එපා ස්තූතියි"</string>
     <string name="deletion_helper_upsell_activate" msgid="7157360257760895976">"ක්‍රියාත්මක කරන්න"</string>
     <string name="deletion_helper_apps_group_title" msgid="2578309121350341258">"කලාතුරකින් භාවිතා කරන යෙදුම්"</string>

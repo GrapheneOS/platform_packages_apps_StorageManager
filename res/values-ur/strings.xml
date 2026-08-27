@@ -39,7 +39,6 @@
     <string name="deletion_helper_clear_dialog_message" msgid="5196490478187120700">"آپ کے آلہ سے <xliff:g id="CLEARABLE_BYTES">%1$s</xliff:g> مواد ہٹا دیا جائے گا"</string>
     <string name="deletion_helper_clear_dialog_remove" msgid="863575755467985516">"جگہ خالی کریں"</string>
     <string name="deletion_helper_upsell_title" msgid="8512037674466762017">"خودکار طور پر اسٹوریج کا نظم کریں؟"</string>
-    <string name="deletion_helper_upsell_summary" msgid="2301597713694474407">"<xliff:g id="USED">%1$s</xliff:g> اب خالی ہے۔ اسٹوریج مینیجر کو خودکار طور پر اپنے آلہ سے بیک اپ شدہ مواد ہٹا کر جگہ خالی کرنے دیں؟"</string>
     <string name="deletion_helper_upsell_cancel" msgid="7084167642850053889">"نہیں شکریہ"</string>
     <string name="deletion_helper_upsell_activate" msgid="7157360257760895976">"آن کریں"</string>
     <string name="deletion_helper_apps_group_title" msgid="2578309121350341258">"کبھی کبھار استعمال کی جانے والی ایپس"</string>

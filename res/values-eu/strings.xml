@@ -39,7 +39,6 @@
     <string name="deletion_helper_clear_dialog_message" msgid="5196490478187120700">"<xliff:g id="CLEARABLE_BYTES">%1$s</xliff:g> hartzen dituen edukia kenduko da gailutik"</string>
     <string name="deletion_helper_clear_dialog_remove" msgid="863575755467985516">"Egin tokia"</string>
     <string name="deletion_helper_upsell_title" msgid="8512037674466762017">"Memoria automatikoki kudeatzea nahi duzu?"</string>
-    <string name="deletion_helper_upsell_summary" msgid="2301597713694474407">"<xliff:g id="USED">%1$s</xliff:g> daude libre. Memoria-kudeatzaileak babeskopia duen edukia kentzea nahi duzu, automatikoki tokia egiteko?"</string>
     <string name="deletion_helper_upsell_cancel" msgid="7084167642850053889">"Ez, eskerrik asko"</string>
     <string name="deletion_helper_upsell_activate" msgid="7157360257760895976">"Aktibatu"</string>
     <string name="deletion_helper_apps_group_title" msgid="2578309121350341258">"Gutxitan erabiltzen diren aplikazioak"</string>

@@ -39,7 +39,6 @@
     <string name="deletion_helper_clear_dialog_message" msgid="5196490478187120700">"ستتم إزالة <xliff:g id="CLEARABLE_BYTES">%1$s</xliff:g> من المحتوى من جهازك."</string>
     <string name="deletion_helper_clear_dialog_remove" msgid="863575755467985516">"إخلاء بعض المساحة"</string>
     <string name="deletion_helper_upsell_title" msgid="8512037674466762017">"هل تريد إدارة مساحة التخزين تلقائيًا؟"</string>
-    <string name="deletion_helper_upsell_summary" msgid="2301597713694474407">"أصبح خاليًا الآن <xliff:g id="USED">%1$s</xliff:g>. هل تسمح لمدير مساحة التخزين بالتفريغ التلقائي للمساحة بإزالة المحتوى من جهازك بعد أن احتفظت بنسخة احتياطية منه؟"</string>
     <string name="deletion_helper_upsell_cancel" msgid="7084167642850053889">"لا، شكرًا"</string>
     <string name="deletion_helper_upsell_activate" msgid="7157360257760895976">"تفعيل"</string>
     <string name="deletion_helper_apps_group_title" msgid="2578309121350341258">"التطبيقات المستخدمة قليلاً"</string>

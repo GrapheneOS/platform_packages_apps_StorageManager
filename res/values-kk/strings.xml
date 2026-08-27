@@ -39,7 +39,6 @@
     <string name="deletion_helper_clear_dialog_message" msgid="5196490478187120700">"Құрылғыдан <xliff:g id="CLEARABLE_BYTES">%1$s</xliff:g> көлеміндегі контент өшіріледі"</string>
     <string name="deletion_helper_clear_dialog_remove" msgid="863575755467985516">"Орын босату"</string>
     <string name="deletion_helper_upsell_title" msgid="8512037674466762017">"Жад автоматты басқарылсын ба?"</string>
-    <string name="deletion_helper_upsell_summary" msgid="2301597713694474407">"<xliff:g id="USED">%1$s</xliff:g> қазір бос. Жад менеджері құрылғыдағы контенттің сақтық көшірмесін өшіру арқылы орынды автоматты түрде босатсын ба?"</string>
     <string name="deletion_helper_upsell_cancel" msgid="7084167642850053889">"Жоқ, рақмет"</string>
     <string name="deletion_helper_upsell_activate" msgid="7157360257760895976">"Қосу"</string>
     <string name="deletion_helper_apps_group_title" msgid="2578309121350341258">"Сирек пайдаланылатын қолданбалар"</string>
