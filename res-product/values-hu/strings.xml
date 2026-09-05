@@ -16,6 +16,6 @@
 
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="deletion_helper_upsell_summary" product="default" msgid="5537783845958110854">"A(z) <xliff:g id="USED">%1$s</xliff:g> most díjmentes. Engedélyezi, hogy a Tárhelykezelő automatikusan tárhelyet szabadítson fel azáltal, hogy eltávolítja a telefonról azokat a tartalmakat, amelyekről már készült biztonsági másolat?"</string>
+    <string name="deletion_helper_upsell_summary" product="default" msgid="5537783845958110854">"<xliff:g id="USED">%1$s</xliff:g> szabad. Engedélyezi, hogy a Tárhelykezelő automatikusan tárhelyet szabadítson fel azáltal, hogy eltávolítja a telefonról azokat a tartalmakat, amelyekről már készült biztonsági másolat?"</string>
     <string name="deletion_helper_upsell_summary" product="desktop" msgid="8144749676041023855">"<xliff:g id="USED">%1$s</xliff:g> szabad. Szeretné, hogy a tárhelykezelő automatikusan tárhelyet szabadítson fel eszközén az olyan tartalmak eltávolításával, amelyekről már készült biztonsági másolat?"</string>
 </resources>
