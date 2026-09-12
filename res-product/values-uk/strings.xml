@@ -16,6 +16,6 @@
 
 <resources xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="deletion_helper_upsell_summary" product="default" msgid="5537783845958110854">"<xliff:g id="USED">%1$s</xliff:g> тепер безкоштовно. Дозволити диспетчеру пам’яті автоматично звільняти місце, видаляючи резервні копії даних із телефона?"</string>
-    <string name="deletion_helper_upsell_summary" product="desktop" msgid="8144749676041023855">"<xliff:g id="USED">%1$s</xliff:g> тепер безкоштовно. Дозволити диспетчеру пам’яті автоматично звільняти місце, видаляючи резервні копії даних із пристрою?"</string>
+    <string name="deletion_helper_upsell_summary" product="default" msgid="5537783845958110854">"Звільнено <xliff:g id="USED">%1$s</xliff:g>. Дозволити менеджеру сховища автоматично звільняти місце, видаляючи з телефона контент, для якого вже створено резервні копії?"</string>
+    <string name="deletion_helper_upsell_summary" product="desktop" msgid="8144749676041023855">"Звільнено <xliff:g id="USED">%1$s</xliff:g>. Дозволити менеджеру сховища автоматично звільняти місце, видаляючи з пристрою контент, для якого вже створено резервні копії?"</string>
 </resources>
