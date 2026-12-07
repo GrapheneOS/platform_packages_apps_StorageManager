@@ -15,14 +15,12 @@
 -->
 
 <resources>
-    <style name="Theme.SettingsBase" parent="@android:style/Theme.DeviceDefault.Settings" />
-
-    <style name="PreferenceTheme" parent="Theme.SettingsBase">
+    <style name="PreferenceTheme" parent="@android:style/Theme.DeviceDefault.Settings">
         <item name="android:preferenceStyle">@style/Preference</item>
         <item name="dropdownPreferenceStyle">@style/Preference.DropDown.Material</item>
     </style>
 
-    <style name="StorageManager" parent="Theme.SettingsBase">
+    <style name="StorageManager" parent="@android:style/Theme.DeviceDefault.Settings">
         <item name="preferenceTheme">@style/PreferenceTheme</item>
         <item name="android:windowOptOutEdgeToEdgeEnforcement">true</item>
     </style>
